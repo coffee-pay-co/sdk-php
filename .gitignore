@@ -1,0 +1,10 @@
+/vendor/
+/.idea/
+/.vscode/
+.DS_Store
+composer.lock
+phpunit.xml
+.phpunit.result.cache
+
+PUBLISHING.md
+example.php
